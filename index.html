@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Nguyễn Minh Quang</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; margin: 0; background-color: #f0f2f5; color: #1c1e21; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        
+        .profile-card { background: #fff; width: 90%; max-width: 500px; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; }
+        
+        h1 { margin: 10px 0; color: #0866ff; font-size: 24px; }
+        .tagline { color: #65676b; font-size: 14px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .info-box { background: #f7f8fa; padding: 20px; border-radius: 12px; text-align: left; margin-bottom: 25px; }
+        .info-item { margin-bottom: 10px; font-size: 15px; display: flex; align-items: center; }
+        .info-item b { width: 120px; color: #4b4f56; }
+        
+        .links-container { display: flex; flex-direction: column; gap: 12px; }
+        
+        .link-btn { text-decoration: none; padding: 12px; border-radius: 10px; font-weight: 600; display: flex; align-items: center; justify-content: center; transition: 0.3s; color: white; }
+        
+        /* Màu xanh Facebook */
+        .fb-btn { background-color: #0866ff; }
+        .fb-btn:hover { background-color: #075ce4; transform: translateY(-2px); }
+        
+        /* Màu xanh Spotify */
+        .spot-btn { background-color: #1db954; }
+        .spot-btn:hover { background-color: #1aa34a; transform: translateY(-2px); }
+
+        .story { margin-top: 25px; font-size: 14px; line-height: 1.6; color: #606770; font-style: italic; border-top: 1px solid #eee; padding-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <h1>Nguyễn Minh Quang</h1>
+        <div class="tagline">Học sinh lớp 12D5 • THPT Dương Xá</div>
+
+        <div class="info-box">
+            <div class="info-item"><b>🎂 Ngày sinh:</b> 20/12/2008</div>
+            <div class="info-item"><b>🏫 Trường:</b> THPT Dương Xá</div>
+            <div class="info-item"><b>🎬 Sở thích:</b> Xem phim & Nghe nhạc</div>
+        </div>
+
+        <div class="links-container">
+            <a href="https://www.facebook.com/share/18GiJrod39/" class="link-btn fb-btn" target="_blank">
+                Kết nối qua Facebook
+            </a>
+
+            <a href="https://open.spotify.com/playlist/68PKq8OvpLyqBVdmPi2zSR?si=VwKKTMp1TkKwP87ZyTuvLw&pi=fW3_vGqrRwSK_" class="link-btn spot-btn" target="_blank">
+                Nghe nhạc trên Spotify
+            </a>
+        </div>
+
+        <div class="story">
+            "Sống trọn khoảnh khắc cuối cấp cùng phim ảnh và âm nhạc."
+        </div>
+    </div>
+
+</body>
+</html>
